@@ -1,8 +1,6 @@
 <p align="center">
   <img src="assets/images/khattat-banner.png" alt="Khattat WordPress Plugin" width="100%">
 </p>
-[فارسی](README.md) | [English](en-README.md)
-
 # خطاط (Khattat)
 
 **افزونه رایگان و متن‌باز وردپرس برای مدیریت تایپوگرافی، فونت‌ها، رنگ‌ها و استخراج هوشمند فونت**
