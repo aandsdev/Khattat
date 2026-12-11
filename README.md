@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/khattat-banner.png" alt="Khattat WordPress Plugin" width="100%">
+</p>
 [فارسی](README.md) | [English](en-README.md)
 
 # خطاط (Khattat)
