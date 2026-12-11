@@ -1,0 +1,1501 @@
+# Copyright (C) 2026 A&S Software Development Team (https://dev.aandsglobal.com)
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Khattat 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/aandsdev/khattat/issues\n"
+"POT-Creation-Date: 2026-12-11 12:00+0000\n"
+"PO-Revision-Date: 2026-12-11 12:00+0000\n"
+"Last-Translator: A&S Software Development Team <https://dev.aandsglobal.com>\n"
+"Language-Team: A&S Software Development Team <https://dev.aandsglobal.com>\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: khattat\n"
+
+#: includes/Admin/AdminManager.php:51
+msgid "خطاط — مدیریت تایپوگرافی و فونت"
+msgstr "خطاط — مدیریت تایپوگرافی و فونت"
+
+#: includes/Admin/AdminManager.php:52
+#: includes/Admin/AdminManager.php:137
+#: templates/admin-app.php:25
+msgid "خطاط (Khattat)"
+msgstr "خطاط (Khattat)"
+
+#: includes/Admin/AdminManager.php:71
+msgid "تنظیمات خطاط"
+msgstr "تنظیمات خطاط"
+
+#: includes/Admin/AdminManager.php:122
+msgid "شما مجوز دسترسی به این صفحه را ندارید."
+msgstr "شما مجوز دسترسی به این صفحه را ندارید."
+
+#: includes/Admin/AdminManager.php:138
+msgid "مدیریت جامع فونت، تایپوگرافی، استخراج هوشمند فونت و رنگ‌بندی وردپرس"
+msgstr "مدیریت جامع فونت، تایپوگرافی، استخراج هوشمند فونت و رنگ‌بندی وردپرس"
+
+#: includes/Admin/AdminManager.php:139
+msgid "۱۰۰٪ رایگان و متن‌باز"
+msgstr "۱۰۰٪ رایگان و متن‌باز"
+
+#: includes/Admin/AdminManager.php:140
+msgid "توسعه‌یافته توسط A&S Software Development Team"
+msgstr "توسعه‌یافته توسط A&S Software Development Team"
+
+#: includes/Admin/AdminManager.php:141
+#: templates/admin-app.php:44
+msgid "ذخیره تنظیمات"
+msgstr "ذخیره تنظیمات"
+
+#: includes/Admin/AdminManager.php:142
+msgid "در حال ذخیره..."
+msgstr "در حال ذخیره..."
+
+#: includes/Admin/AdminManager.php:143
+msgid "تغییرات ذخیره‌نشده دارید"
+msgstr "تغییرات ذخیره‌نشده دارید"
+
+#: includes/Admin/AdminManager.php:144
+#: templates/admin-app.php:41
+msgid "پیش‌نمایش زنده سایت"
+msgstr "پیش‌نمایش زنده سایت"
+
+#: includes/Admin/AdminManager.php:145
+msgid "در حال آماده‌سازی پیش‌نمایش..."
+msgstr "در حال آماده‌سازی پیش‌نمایش..."
+
+#: includes/Admin/AdminManager.php:148
+msgid "پیشخوان"
+msgstr "پیشخوان"
+
+#: includes/Admin/AdminManager.php:149
+msgid "کتابخانه فونت‌ها"
+msgstr "کتابخانه فونت‌ها"
+
+#: includes/Admin/AdminManager.php:150
+msgid "فونت‌های گوگل"
+msgstr "فونت‌های گوگل"
+
+#: includes/Admin/AdminManager.php:151
+msgid "آپلود فونت"
+msgstr "آپلود فونت"
+
+#: includes/Admin/AdminManager.php:152
+msgid "استخراج فونت"
+msgstr "استخراج فونت"
+
+#: includes/Admin/AdminManager.php:153
+msgid "تایپوگرافی"
+msgstr "تایپوگرافی"
+
+#: includes/Admin/AdminManager.php:154
+msgid "رنگ‌بندی"
+msgstr "رنگ‌بندی"
+
+#: includes/Admin/AdminManager.php:155
+msgid "سلکتورهای سفارشی"
+msgstr "سلکتورهای سفارشی"
+
+#: includes/Admin/AdminManager.php:156
+msgid "تنظیمات واکنش‌گرا"
+msgstr "تنظیمات واکنش‌گرا"
+
+#: includes/Admin/AdminManager.php:157
+msgid "عملکرد و کش"
+msgstr "عملکرد و کش"
+
+#: includes/Admin/AdminManager.php:158
+msgid "تنظیمات عمومی"
+msgstr "تنظیمات عمومی"
+
+#: includes/Admin/AdminManager.php:161
+msgid "به خطاط خوش آمدید"
+msgstr "به خطاط خوش آمدید"
+
+#: includes/Admin/AdminManager.php:162
+msgid "تمام فونت‌ها، تایپوگرافی عناصر عمومی، ووکامرس، المنتور، گوتنبرگ و رنگ‌های سایت را بدون نوشتن حتی یک خط کد مدیریت کنید. تغییرات فقط روی بخش کاربری (Frontend) اعمال می‌شوند و محیط مدیریت وردپرس دست‌نخورده باقی می‌ماند."
+msgstr "تمام فونت‌ها، تایپوگرافی عناصر عمومی، ووکامرس، المنتور، گوتنبرگ و رنگ‌های سایت را بدون نوشتن حتی یک خط کد مدیریت کنید. تغییرات فقط روی بخش کاربری (Frontend) اعمال می‌شوند و محیط مدیریت وردپرس دست‌نخورده باقی می‌ماند."
+
+#: includes/Admin/AdminManager.php:163
+msgid "خانواده فونت در کتابخانه"
+msgstr "خانواده فونت در کتابخانه"
+
+#: includes/Admin/AdminManager.php:164
+msgid "فونت فعال در سایت"
+msgstr "فونت فعال در سایت"
+
+#: includes/Admin/AdminManager.php:165
+msgid "سلکتور سفارشی"
+msgstr "سلکتور سفارشی"
+
+#: includes/Admin/AdminManager.php:166
+msgid "حجم فایل CSS بهینه"
+msgstr "حجم فایل CSS بهینه"
+
+#: includes/Admin/AdminManager.php:167
+msgid "دسترسی سریع"
+msgstr "دسترسی سریع"
+
+#: includes/Admin/AdminManager.php:168
+msgid "افزودن از Google Fonts"
+msgstr "افزودن از Google Fonts"
+
+#: includes/Admin/AdminManager.php:169
+#: includes/Admin/AdminManager.php:232
+msgid "آپلود فونت اختصاصی"
+msgstr "آپلود فونت اختصاصی"
+
+#: includes/Admin/AdminManager.php:170
+msgid "استخراج فونت از سایت دیگر"
+msgstr "استخراج فونت از سایت دیگر"
+
+#: includes/Admin/AdminManager.php:171
+msgid "تنظیم تایپوگرافی سایت"
+msgstr "تنظیم تایپوگرافی سایت"
+
+#: includes/Admin/AdminManager.php:172
+msgid "اطلاعات محصول و توسعه‌دهنده"
+msgstr "اطلاعات محصول و توسعه‌دهنده"
+
+#: includes/Admin/AdminManager.php:173
+msgid "نسخه افزونه"
+msgstr "نسخه افزونه"
+
+#: includes/Admin/AdminManager.php:174
+msgid "توسعه‌دهنده"
+msgstr "توسعه‌دهنده"
+
+#: includes/Admin/AdminManager.php:175
+msgid "وب‌سایت رسمی"
+msgstr "وب‌سایت رسمی"
+
+#: includes/Admin/AdminManager.php:176
+msgid "مخزن رسمی GitHub"
+msgstr "مخزن رسمی GitHub"
+
+#: includes/Admin/AdminManager.php:177
+msgid "مدل انتشار"
+msgstr "مدل انتشار"
+
+#: includes/Admin/AdminManager.php:178
+msgid "کاملاً رایگان، بدون تبلیغات، بدون محدودیت و بدون ارسال اطلاعات (Telemetry-Free)"
+msgstr "کاملاً رایگان، بدون تبلیغات، بدون محدودیت و بدون ارسال اطلاعات (Telemetry-Free)"
+
+#: includes/Admin/AdminManager.php:181
+msgid "جست‌وجوی نام خانواده فونت..."
+msgstr "جست‌وجوی نام خانواده فونت..."
+
+#: includes/Admin/AdminManager.php:182
+msgid "منبع فونت"
+msgstr "منبع فونت"
+
+#: includes/Admin/AdminManager.php:183
+msgid "همه منابع"
+msgstr "همه منابع"
+
+#: includes/Admin/AdminManager.php:184
+msgid "Google Fonts"
+msgstr "Google Fonts"
+
+#: includes/Admin/AdminManager.php:185
+msgid "آپلود اختصاصی"
+msgstr "آپلود اختصاصی"
+
+#: includes/Admin/AdminManager.php:186
+msgid "استخراج‌شده"
+msgstr "استخراج‌شده"
+
+#: includes/Admin/AdminManager.php:187
+msgid "همه خانواده‌ها"
+msgstr "همه خانواده‌ها"
+
+#: includes/Admin/AdminManager.php:188
+msgid "همه وزن‌ها"
+msgstr "همه وزن‌ها"
+
+#: includes/Admin/AdminManager.php:189
+msgid "همه سبک‌ها"
+msgstr "همه سبک‌ها"
+
+#: includes/Admin/AdminManager.php:190
+msgid "همه فرمت‌ها"
+msgstr "همه فرمت‌ها"
+
+#: includes/Admin/AdminManager.php:191
+msgid "هنوز فونتی در کتابخانه ثبت نشده است. از بخش فونت‌های گوگل، آپلود فونت یا استخراج فونت استفاده کنید."
+msgstr "هنوز فونتی در کتابخانه ثبت نشده است. از بخش فونت‌های گوگل، آپلود فونت یا استخراج فونت استفاده کنید."
+
+#: includes/Admin/AdminManager.php:192
+msgid "Variable Font"
+msgstr "Variable Font"
+
+#: includes/Admin/AdminManager.php:193
+msgid "میزبانی روی هاست (Local)"
+msgstr "میزبانی روی هاست (Local)"
+
+#: includes/Admin/AdminManager.php:194
+msgid "بارگذاری از منبع اصلی (Remote)"
+msgstr "بارگذاری از منبع اصلی (Remote)"
+
+#: includes/Admin/AdminManager.php:195
+msgid "وزن و سبک ثبت‌شده"
+msgstr "وزن و سبک ثبت‌شده"
+
+#: includes/Admin/AdminManager.php:196
+msgid "در حال استفاده در تنظیمات"
+msgstr "در حال استفاده در تنظیمات"
+
+#: includes/Admin/AdminManager.php:197
+msgid "استفاده‌نشده"
+msgstr "استفاده‌نشده"
+
+#: includes/Admin/AdminManager.php:198
+msgid "ویرایش و فایل‌ها"
+msgstr "ویرایش و فایل‌ها"
+
+#: includes/Admin/AdminManager.php:199
+msgid "محل‌های استفاده"
+msgstr "محل‌های استفاده"
+
+#: includes/Admin/AdminManager.php:200
+msgid "حذف فونت"
+msgstr "حذف فونت"
+
+#: includes/Admin/AdminManager.php:201
+msgid "مدیریت خانواده فونت و وزن‌ها"
+msgstr "مدیریت خانواده فونت و وزن‌ها"
+
+#: includes/Admin/AdminManager.php:202
+msgid "نام خانواده فونت"
+msgstr "نام خانواده فونت"
+
+#: includes/Admin/AdminManager.php:203
+msgid "فونت جایگزین (Fallback)"
+msgstr "فونت جایگزین (Fallback)"
+
+#: includes/Admin/AdminManager.php:204
+msgid "یادداشت / منبع"
+msgstr "یادداشت / منبع"
+
+#: includes/Admin/AdminManager.php:205
+msgid "Preload در Head"
+msgstr "Preload در Head"
+
+#: includes/Admin/AdminManager.php:206
+msgid "حذف این وزن"
+msgstr "حذف این وزن"
+
+#: includes/Admin/AdminManager.php:207
+msgid "محل‌های استفاده فونت در تنظیمات خطاط"
+msgstr "محل‌های استفاده فونت در تنظیمات خطاط"
+
+#: includes/Admin/AdminManager.php:208
+msgid "این فونت هم‌اکنون در هیچ‌یک از بخش‌های تایپوگرافی یا سلکتورهای سفارشی انتخاب نشده است."
+msgstr "این فونت هم‌اکنون در هیچ‌یک از بخش‌های تایپوگرافی یا سلکتورهای سفارشی انتخاب نشده است."
+
+#: includes/Admin/AdminManager.php:209
+msgid "هشدار حذف هوشمند فونت"
+msgstr "هشدار حذف هوشمند فونت"
+
+#: includes/Admin/AdminManager.php:210
+msgid "تأیید نهایی و حذف کامل فونت"
+msgstr "تأیید نهایی و حذف کامل فونت"
+
+#: includes/Admin/AdminManager.php:211
+msgid "آیا از حذف این فونت از کتابخانه خطاط اطمینان دارید؟"
+msgstr "آیا از حذف این فونت از کتابخانه خطاط اطمینان دارید؟"
+
+#: includes/Admin/AdminManager.php:214
+msgid "جست‌وجوی فونت در Google Fonts (مثلاً Vazirmatn, Rubik, Inter, Lora)..."
+msgstr "جست‌وجوی فونت در Google Fonts (مثلاً Vazirmatn, Rubik, Inter, Lora)..."
+
+#: includes/Admin/AdminManager.php:215
+msgid "همه زبان‌ها"
+msgstr "همه زبان‌ها"
+
+#: includes/Admin/AdminManager.php:216
+msgid "فارسی / عربی"
+msgstr "فارسی / عربی"
+
+#: includes/Admin/AdminManager.php:217
+msgid "لاتین (انگلیسی)"
+msgstr "لاتین (انگلیسی)"
+
+#: includes/Admin/AdminManager.php:218
+msgid "انتخاب وزن‌ها و افزودن به کتابخانه"
+msgstr "انتخاب وزن‌ها و افزودن به کتابخانه"
+
+#: includes/Admin/AdminManager.php:219
+msgid "در کتابخانه موجود است (افزودن/به‌روزرسانی وزن)"
+msgstr "در کتابخانه موجود است (افزودن/به‌روزرسانی وزن)"
+
+#: includes/Admin/AdminManager.php:220
+msgid "افزودن فونت از Google Fonts"
+msgstr "افزودن فونت از Google Fonts"
+
+#: includes/Admin/AdminManager.php:221
+msgid "وزن‌های موردنیاز را انتخاب کنید:"
+msgstr "وزن‌های موردنیاز را انتخاب کنید:"
+
+#: includes/Admin/AdminManager.php:222
+msgid "سبک‌های موردنیاز:"
+msgstr "سبک‌های موردنیاز:"
+
+#: includes/Admin/AdminManager.php:223
+msgid "روش بارگذاری فونت:"
+msgstr "روش بارگذاری فونت:"
+
+#: includes/Admin/AdminManager.php:224
+msgid "Local Hosting (پیشنهادی — دانلود و ذخیره روی هاست وردپرس)"
+msgstr "Local Hosting (پیشنهادی — دانلود و ذخیره روی هاست وردپرس)"
+
+#: includes/Admin/AdminManager.php:225
+msgid "فقط فایل‌های وزن و سبک انتخاب‌شده دریافت و روی سرور شما ذخیره می‌شوند تا سرعت و حریم خصوصی حفظ شود."
+msgstr "فقط فایل‌های وزن و سبک انتخاب‌شده دریافت و روی سرور شما ذخیره می‌شوند تا سرعت و حریم خصوصی حفظ شود."
+
+#: includes/Admin/AdminManager.php:226
+msgid "Remote Loading (بارگذاری مستقیم از سرورهای Google Fonts)"
+msgstr "Remote Loading (بارگذاری مستقیم از سرورهای Google Fonts)"
+
+#: includes/Admin/AdminManager.php:227
+msgid "استایل CSS2 مستقیماً از CDN گوگل فراخوانی می‌شود."
+msgstr "استایل CSS2 مستقیماً از CDN گوگل فراخوانی می‌شود."
+
+#: includes/Admin/AdminManager.php:228
+msgid "افزودن فونت به کتابخانه"
+msgstr "افزودن فونت به کتابخانه"
+
+#: includes/Admin/AdminManager.php:229
+msgid "در حال دریافت و ثبت فونت..."
+msgstr "در حال دریافت و ثبت فونت..."
+
+#: includes/Admin/AdminManager.php:233
+msgid "فایل‌های فونت استاندارد WOFF2، WOFF یا TTF را بارگذاری کنید. برای افزودن چندین وزن به یک خانواده، نام خانواده فونت را یکسان وارد نمایید."
+msgstr "فایل‌های فونت استاندارد WOFF2، WOFF یا TTF را بارگذاری کنید. برای افزودن چندین وزن به یک خانواده، نام خانواده فونت را یکسان وارد نمایید."
+
+#: includes/Admin/AdminManager.php:234
+msgid "مثال: IRANSansX یا Dana یا MyCustomFont"
+msgstr "مثال: IRANSansX یا Dana یا MyCustomFont"
+
+#: includes/Admin/AdminManager.php:235
+msgid "وزن فونت (Font Weight)"
+msgstr "وزن فونت (Font Weight)"
+
+#: includes/Admin/AdminManager.php:236
+msgid "Variable Range (100 900 — تشخیص خودکار محورهای فونت متغیر)"
+msgstr "Variable Range (100 900 — تشخیص خودکار محورهای فونت متغیر)"
+
+#: includes/Admin/AdminManager.php:237
+msgid "سبک فونت (Font Style)"
+msgstr "سبک فونت (Font Style)"
+
+#: includes/Admin/AdminManager.php:238
+msgid "انتخاب فایل فونت (WOFF2, WOFF, TTF — حداکثر ۱۵ مگابایت)"
+msgstr "انتخاب فایل فونت (WOFF2, WOFF, TTF — حداکثر ۱۵ مگابایت)"
+
+#: includes/Admin/AdminManager.php:239
+msgid "فعال‌سازی Preload برای این فایل فونت در تگ <head>"
+msgstr "فعال‌سازی Preload برای این فایل فونت در تگ <head>"
+
+#: includes/Admin/AdminManager.php:240
+msgid "پیش‌نمایش فایل انتخاب‌شده پیش از ثبت نهایی:"
+msgstr "پیش‌نمایش فایل انتخاب‌شده پیش از ثبت نهایی:"
+
+#: includes/Admin/AdminManager.php:241
+msgid "آپلود و ثبت در کتابخانه"
+msgstr "آپلود و ثبت در کتابخانه"
+
+#: includes/Admin/AdminManager.php:242
+msgid "در حال اعتبارسنجی باینری و ذخیره فونت..."
+msgstr "در حال اعتبارسنجی باینری و ذخیره فونت..."
+
+#: includes/Admin/AdminManager.php:245
+msgid "سیستم هوشمند استخراج فونت (Font Extractor)"
+msgstr "سیستم هوشمند استخراج فونت (Font Extractor)"
+
+#: includes/Admin/AdminManager.php:246
+msgid "آدرس یک صفحه وب یا فایل CSS خارجی را وارد کنید تا خطاط تعریف‌های @font-face را استخراج کرده و فونت‌های واقعاً استفاده‌شده در DOM صفحه را از فونت‌های صرفاً تعریف‌شده تفکیک کند."
+msgstr "آدرس یک صفحه وب یا فایل CSS خارجی را وارد کنید تا خطاط تعریف‌های @font-face را استخراج کرده و فونت‌های واقعاً استفاده‌شده در DOM صفحه را از فونت‌های صرفاً تعریف‌شده تفکیک کند."
+
+#: includes/Admin/AdminManager.php:247
+msgid "بررسی آدرس صفحه وب (Page URL — تحلیل HTML، DOM و CSS)"
+msgstr "بررسی آدرس صفحه وب (Page URL — تحلیل HTML، DOM و CSS)"
+
+#: includes/Admin/AdminManager.php:248
+msgid "بررسی مستقیم فایل استایل (CSS URL — استخراج @font-face)"
+msgstr "بررسی مستقیم فایل استایل (CSS URL — استخراج @font-face)"
+
+#: includes/Admin/AdminManager.php:249
+msgid "https://example.com یا https://example.com/assets/fonts.css"
+msgstr "https://example.com یا https://example.com/assets/fonts.css"
+
+#: includes/Admin/AdminManager.php:250
+msgid "شروع تحلیل و استخراج فونت‌ها"
+msgstr "شروع تحلیل و استخراج فونت‌ها"
+
+#: includes/Admin/AdminManager.php:251
+msgid "در حال تحلیل امن صفحه، استایل‌ها و درخت DOM..."
+msgstr "در حال تحلیل امن صفحه، استایل‌ها و درخت DOM..."
+
+#: includes/Admin/AdminManager.php:252
+msgid "فونت‌های استفاده‌شده (Used Fonts)"
+msgstr "فونت‌های استفاده‌شده (Used Fonts)"
+
+#: includes/Admin/AdminManager.php:253
+msgid "تمام فونت‌های تعریف‌شده (Defined Fonts)"
+msgstr "تمام فونت‌های تعریف‌شده (Defined Fonts)"
+
+#: includes/Admin/AdminManager.php:254
+msgid "تعریف‌شده بدون شواهد استفاده در DOM"
+msgstr "تعریف‌شده بدون شواهد استفاده در DOM"
+
+#: includes/Admin/AdminManager.php:255
+msgid "انتخاب"
+msgstr "انتخاب"
+
+#: includes/Admin/AdminManager.php:256
+#: includes/Admin/AdminManager.php:277
+msgid "خانواده فونت"
+msgstr "خانواده فونت"
+
+#: includes/Admin/AdminManager.php:257
+msgid "وزن / سبک"
+msgstr "وزن / سبک"
+
+#: includes/Admin/AdminManager.php:258
+#: includes/Admin/AdminManager.php:362
+msgid "فرمت"
+msgstr "فرمت"
+
+#: includes/Admin/AdminManager.php:259
+msgid "وضعیت دسترسی و استفاده"
+msgstr "وضعیت دسترسی و استفاده"
+
+#: includes/Admin/AdminManager.php:260
+msgid "آدرس فایل و منبع"
+msgstr "آدرس فایل و منبع"
+
+#: includes/Admin/AdminManager.php:261
+msgid "روش افزودن به کتابخانه"
+msgstr "روش افزودن به کتابخانه"
+
+#: includes/Admin/AdminManager.php:262
+msgid "Download & Host Locally (ذخیره روی هاست)"
+msgstr "Download & Host Locally (ذخیره روی هاست)"
+
+#: includes/Admin/AdminManager.php:263
+msgid "Use Original Source (بارگذاری از منبع اصلی)"
+msgstr "Use Original Source (بارگذاری از منبع اصلی)"
+
+#: includes/Admin/AdminManager.php:264
+msgid "افزودن موارد انتخاب‌شده به کتابخانه"
+msgstr "افزودن موارد انتخاب‌شده به کتابخانه"
+
+#: includes/Admin/AdminManager.php:265
+msgid "در حال پردازش و افزودن فونت‌های انتخابی..."
+msgstr "در حال پردازش و افزودن فونت‌های انتخابی..."
+
+#: includes/Admin/AdminManager.php:266
+msgid "گزارش شفافیت و محدودیت‌های تحلیل فنی"
+msgstr "گزارش شفافیت و محدودیت‌های تحلیل فنی"
+
+#: includes/Admin/AdminManager.php:267
+msgid "سلکتورهای منطبق در DOM:"
+msgstr "سلکتورهای منطبق در DOM:"
+
+#: includes/Admin/AdminManager.php:268
+msgid "تعداد عناصر منطبق:"
+msgstr "تعداد عناصر منطبق:"
+
+#: includes/Admin/AdminManager.php:269
+msgid "انتخاب همه موارد قابل واردسازی"
+msgstr "انتخاب همه موارد قابل واردسازی"
+
+#: includes/Admin/AdminManager.php:270
+msgid "در این گروه فونتی یافت نشد."
+msgstr "در این گروه فونتی یافت نشد."
+
+#: includes/Admin/AdminManager.php:273
+#: includes/Fonts/FontLibrary.php:608
+msgid "پیش‌فرض (همه دستگاه‌ها)"
+msgstr "پیش‌فرض (همه دستگاه‌ها)"
+
+#: includes/Admin/AdminManager.php:274
+#: includes/Fonts/FontLibrary.php:609
+msgid "دسکتاپ"
+msgstr "دسکتاپ"
+
+#: includes/Admin/AdminManager.php:275
+#: includes/Fonts/FontLibrary.php:610
+msgid "تبلت"
+msgstr "تبلت"
+
+#: includes/Admin/AdminManager.php:276
+#: includes/Fonts/FontLibrary.php:611
+msgid "موبایل"
+msgstr "موبایل"
+
+#: includes/Admin/AdminManager.php:278
+msgid "— پیش‌فرض قالب / ارث‌بری —"
+msgstr "— پیش‌فرض قالب / ارث‌بری —"
+
+#: includes/Admin/AdminManager.php:279
+msgid "اندازه فونت (مثال: 16px یا 1.1rem)"
+msgstr "اندازه فونت (مثال: 16px یا 1.1rem)"
+
+#: includes/Admin/AdminManager.php:280
+msgid "وزن فونت"
+msgstr "وزن فونت"
+
+#: includes/Admin/AdminManager.php:281
+msgid "سبک فونت"
+msgstr "سبک فونت"
+
+#: includes/Admin/AdminManager.php:282
+msgid "فاصله خطوط (مثال: 1.8 یا 28px)"
+msgstr "فاصله خطوط (مثال: 1.8 یا 28px)"
+
+#: includes/Admin/AdminManager.php:283
+msgid "فاصله حروف (مثال: 0px یا -0.5px)"
+msgstr "فاصله حروف (مثال: 0px یا -0.5px)"
+
+#: includes/Admin/AdminManager.php:284
+msgid "تزئین متن"
+msgstr "تزئین متن"
+
+#: includes/Admin/AdminManager.php:285
+msgid "تبدیل حروف لاتین"
+msgstr "تبدیل حروف لاتین"
+
+#: includes/Admin/AdminManager.php:286
+msgid "محورهای اختصاصی Variable Font"
+msgstr "محورهای اختصاصی Variable Font"
+
+#: includes/Admin/AdminManager.php:287
+msgid "پاک‌کردن تنظیمات این عنصر در این دستگاه"
+msgstr "پاک‌کردن تنظیمات این عنصر در این دستگاه"
+
+#: includes/Admin/AdminManager.php:288
+msgid "پیش‌نمایش زنده داخلی (Inline Live Preview)"
+msgstr "پیش‌نمایش زنده داخلی (Inline Live Preview)"
+
+#: includes/Admin/AdminManager.php:291
+msgid "#2271b1 یا rgba(34,113,177,0.9)"
+msgstr "#2271b1 یا rgba(34,113,177,0.9)"
+
+#: includes/Admin/AdminManager.php:292
+msgid "پاک‌کردن"
+msgstr "پاک‌کردن"
+
+#: includes/Admin/AdminManager.php:295
+msgid "مدیریت سلکتورهای سفارشی CSS"
+msgstr "مدیریت سلکتورهای سفارشی CSS"
+
+#: includes/Admin/AdminManager.php:296
+msgid "هر بخش دلخواه از قالب یا افزونه‌ها را با وارد کردن Selector استاندارد هدف بگیرید و از طریق کنترل‌های ساختاریافته خطاط (شامل حالت‌های عادی، Hover و Focus) استایل‌دهی کنید."
+msgstr "هر بخش دلخواه از قالب یا افزونه‌ها را با وارد کردن Selector استاندارد هدف بگیرید و از طریق کنترل‌های ساختاریافته خطاط (شامل حالت‌های عادی، Hover و Focus) استایل‌دهی کنید."
+
+#: includes/Admin/AdminManager.php:297
+msgid "+ افزودن سلکتور سفارشی جدید"
+msgstr "+ افزودن سلکتور سفارشی جدید"
+
+#: includes/Admin/AdminManager.php:298
+msgid "عنوان راهنما (اختیاری)"
+msgstr "عنوان راهنما (اختیاری)"
+
+#: includes/Admin/AdminManager.php:299
+msgid "CSS Selector (مثال: .product-title یا #main-content p)"
+msgstr "CSS Selector (مثال: .product-title یا #main-content p)"
+
+#: includes/Admin/AdminManager.php:300
+msgid "فعال"
+msgstr "فعال"
+
+#: includes/Admin/AdminManager.php:301
+msgid "غیرفعال"
+msgstr "غیرفعال"
+
+#: includes/Admin/AdminManager.php:302
+msgid "حالت عادی (Normal)"
+msgstr "حالت عادی (Normal)"
+
+#: includes/Admin/AdminManager.php:303
+msgid "حالت هاور (:hover)"
+msgstr "حالت هاور (:hover)"
+
+#: includes/Admin/AdminManager.php:304
+msgid "حالت فوکوس (:focus)"
+msgstr "حالت فوکوس (:focus)"
+
+#: includes/Admin/AdminManager.php:305
+msgid "رنگ متن (Color)"
+msgstr "رنگ متن (Color)"
+
+#: includes/Admin/AdminManager.php:306
+msgid "رنگ پس‌زمینه (Background)"
+msgstr "رنگ پس‌زمینه (Background)"
+
+#: includes/Admin/AdminManager.php:307
+msgid "رنگ کادر (Border Color)"
+msgstr "رنگ کادر (Border Color)"
+
+#: includes/Admin/AdminManager.php:308
+msgid "پیش‌نمایش تعاملی سلکتور (ماوس را روی کادر ببرید یا کلیک کنید تا Hover و Focus را ببینید):"
+msgstr "پیش‌نمایش تعاملی سلکتور (ماوس را روی کادر ببرید یا کلیک کنید تا Hover و Focus را ببینید):"
+
+#: includes/Admin/AdminManager.php:309
+msgid "هنوز هیچ سلکتور سفارشی ثبت نشده است."
+msgstr "هنوز هیچ سلکتور سفارشی ثبت نشده است."
+
+#: includes/Admin/AdminManager.php:312
+msgid "تنظیمات نقاط شکست واکنش‌گرا (Breakpoints)"
+msgstr "تنظیمات نقاط شکست واکنش‌گرا (Breakpoints)"
+
+#: includes/Admin/AdminManager.php:313
+msgid "تنظیمات سطح Default برای تمام دستگاه‌ها پایه است. در صورتی که برای Desktop، Tablet یا Mobile مقدار اختصاصی وارد کنید، فقط در همان بازه نمایشگر جایگزین مقدار پایه می‌شود."
+msgstr "تنظیمات سطح Default برای تمام دستگاه‌ها پایه است. در صورتی که برای Desktop، Tablet یا Mobile مقدار اختصاصی وارد کنید، فقط در همان بازه نمایشگر جایگزین مقدار پایه می‌شود."
+
+#: includes/Admin/AdminManager.php:314
+msgid "حداکثر عرض موبایل (px) — پیش‌فرض: 767"
+msgstr "حداکثر عرض موبایل (px) — پیش‌فرض: 767"
+
+#: includes/Admin/AdminManager.php:315
+msgid "بازه عرض تبلت (px) — حداکثر تبلت (پیش‌فرض: 1024)"
+msgstr "بازه عرض تبلت (px) — حداکثر تبلت (پیش‌فرض: 1024)"
+
+#: includes/Admin/AdminManager.php:316
+msgid "حداقل عرض دسکتاپ (محاسبه خودکار بدون شکاف)"
+msgstr "حداقل عرض دسکتاپ (محاسبه خودکار بدون شکاف)"
+
+#: includes/Admin/AdminManager.php:317
+msgid "خلاصه قوانین واکنش‌گرای ثبت‌شده"
+msgstr "خلاصه قوانین واکنش‌گرای ثبت‌شده"
+
+#: includes/Admin/AdminManager.php:320
+msgid "بهینه‌سازی عملکرد و مدیریت کش CSS"
+msgstr "بهینه‌سازی عملکرد و مدیریت کش CSS"
+
+#: includes/Admin/AdminManager.php:321
+msgid "ذخیره CSS تولیدشده در فایل ایستا (uploads/khattat/css/khattat-frontend.css)"
+msgstr "ذخیره CSS تولیدشده در فایل ایستا (uploads/khattat/css/khattat-frontend.css)"
+
+#: includes/Admin/AdminManager.php:322
+msgid "فشرده‌سازی خودکار کدهای CSS تولیدشده (Minify)"
+msgstr "فشرده‌سازی خودکار کدهای CSS تولیدشده (Minify)"
+
+#: includes/Admin/AdminManager.php:323
+msgid "عدم بارگذاری فونت‌های استفاده‌نشده در Frontend (بهینه‌سازی مصرف پهنای باند)"
+msgstr "عدم بارگذاری فونت‌های استفاده‌نشده در Frontend (بهینه‌سازی مصرف پهنای باند)"
+
+#: includes/Admin/AdminManager.php:324
+msgid "سیاست نمایش فونت هنگام بارگذاری (font-display)"
+msgstr "سیاست نمایش فونت هنگام بارگذاری (font-display)"
+
+#: includes/Admin/AdminManager.php:325
+msgid "وضعیت فعلی کش و خروجی Frontend"
+msgstr "وضعیت فعلی کش و خروجی Frontend"
+
+#: includes/Admin/AdminManager.php:326
+msgid "پاک‌سازی دستی کش و بازتولید فایل CSS"
+msgstr "پاک‌سازی دستی کش و بازتولید فایل CSS"
+
+#: includes/Admin/AdminManager.php:327
+msgid "در حال بازتولید کش..."
+msgstr "در حال بازتولید کش..."
+
+#: includes/Admin/AdminManager.php:328
+msgid "وضعیت فایل CSS"
+msgstr "وضعیت فایل CSS"
+
+#: includes/Admin/AdminManager.php:329
+msgid "فعال و ذخیره‌شده"
+msgstr "فعال و ذخیره‌شده"
+
+#: includes/Admin/AdminManager.php:330
+msgid "هنوز استایل سفارشی ثبت نشده است"
+msgstr "هنوز استایل سفارشی ثبت نشده است"
+
+#: includes/Admin/AdminManager.php:331
+msgid "آخرین زمان تولید"
+msgstr "آخرین زمان تولید"
+
+#: includes/Admin/AdminManager.php:332
+msgid "فونت‌های بارگذاری‌شده در Frontend"
+msgstr "فونت‌های بارگذاری‌شده در Frontend"
+
+#: includes/Admin/AdminManager.php:333
+msgid "تعداد فایل‌های دارای Preload"
+msgstr "تعداد فایل‌های دارای Preload"
+
+#: includes/Admin/AdminManager.php:336
+msgid "زبان رابط کاربری خطاط"
+msgstr "زبان رابط کاربری خطاط"
+
+#: includes/Admin/AdminManager.php:337
+msgid "فارسی (پیش‌فرض — راست‌به‌چپ RTL)"
+msgstr "فارسی (پیش‌فرض — راست‌به‌چپ RTL)"
+
+#: includes/Admin/AdminManager.php:338
+msgid "English (چپ‌به‌راست LTR)"
+msgstr "English (چپ‌به‌راست LTR)"
+
+#: includes/Admin/AdminManager.php:339
+msgid "فعال‌بودن اعمال استایل‌های خطاط روی Frontend سایت"
+msgstr "فعال‌بودن اعمال استایل‌های خطاط روی Frontend سایت"
+
+#: includes/Admin/AdminManager.php:340
+msgid "متن نمونه پیش‌نمایش فارسی"
+msgstr "متن نمونه پیش‌نمایش فارسی"
+
+#: includes/Admin/AdminManager.php:341
+msgid "متن نمونه پیش‌نمایش انگلیسی"
+msgstr "متن نمونه پیش‌نمایش انگلیسی"
+
+#: includes/Admin/AdminManager.php:342
+msgid "برون‌ریزی، درون‌ریزی و بازنشانی تنظیمات"
+msgstr "برون‌ریزی، درون‌ریزی و بازنشانی تنظیمات"
+
+#: includes/Admin/AdminManager.php:343
+msgid "دریافت فایل پشتیبان تنظیمات (Export JSON)"
+msgstr "دریافت فایل پشتیبان تنظیمات (Export JSON)"
+
+#: includes/Admin/AdminManager.php:344
+msgid "درون‌ریزی تنظیمات از فایل JSON (Import)"
+msgstr "درون‌ریزی تنظیمات از فایل JSON (Import)"
+
+#: includes/Admin/AdminManager.php:345
+msgid "بازنشانی تمام تنظیمات به پیش‌فرض"
+msgstr "بازنشانی تمام تنظیمات به پیش‌فرض"
+
+#: includes/Admin/AdminManager.php:346
+msgid "آیا مطمئن هستید که می‌خواهید تمام تنظیمات تایپوگرافی، رنگ و سلکتورها بازنشانی شوند؟ (فونت‌های کتابخانه حفظ می‌شوند)"
+msgstr "آیا مطمئن هستید که می‌خواهید تمام تنظیمات تایپوگرافی، رنگ و سلکتورها بازنشانی شوند؟ (فونت‌های کتابخانه حفظ می‌شوند)"
+
+#: includes/Admin/AdminManager.php:347
+msgid "سیاست حفظ اطلاعات هنگام حذف افزونه (Uninstall)"
+msgstr "سیاست حفظ اطلاعات هنگام حذف افزونه (Uninstall)"
+
+#: includes/Admin/AdminManager.php:348
+msgid "حذف کامل تمام تنظیمات، جدول کتابخانه و فایل‌های فونت متعلق به خطاط هنگام حذف کامل (Uninstall) افزونه از وردپرس"
+msgstr "حذف کامل تمام تنظیمات، جدول کتابخانه و فایل‌های فونت متعلق به خطاط هنگام حذف کامل (Uninstall) افزونه از وردپرس"
+
+#: includes/Admin/AdminManager.php:349
+msgid "توجه: در هنگام غیرفعال‌سازی موقت (Deactivate)، اطلاعات شما هیچ‌گاه حذف نمی‌شوند. همچنین هیچ اطلاعاتی به سرورهای خارجی یا توسعه‌دهنده ارسال نمی‌گردد."
+msgstr "توجه: در هنگام غیرفعال‌سازی موقت (Deactivate)، اطلاعات شما هیچ‌گاه حذف نمی‌شوند. همچنین هیچ اطلاعاتی به سرورهای خارجی یا توسعه‌دهنده ارسال نمی‌گردد."
+
+#: includes/Admin/AdminManager.php:352
+#: templates/admin-app.php:65
+msgid "بستن"
+msgstr "بستن"
+
+#: includes/Admin/AdminManager.php:353
+msgid "انصراف"
+msgstr "انصراف"
+
+#: includes/Admin/AdminManager.php:354
+msgid "ذخیره"
+msgstr "ذخیره"
+
+#: includes/Admin/AdminManager.php:355
+msgid "حذف"
+msgstr "حذف"
+
+#: includes/Admin/AdminManager.php:356
+msgid "جست‌وجو"
+msgstr "جست‌وجو"
+
+#: includes/Admin/AdminManager.php:357
+msgid "بخش"
+msgstr "بخش"
+
+#: includes/Admin/AdminManager.php:358
+msgid "عنصر"
+msgstr "عنصر"
+
+#: includes/Admin/AdminManager.php:359
+msgid "دستگاه"
+msgstr "دستگاه"
+
+#: includes/Admin/AdminManager.php:360
+#: includes/Admin/AdminManager.php:370
+msgid "وزن"
+msgstr "وزن"
+
+#: includes/Admin/AdminManager.php:361
+msgid "سبک"
+msgstr "سبک"
+
+#: includes/Admin/AdminManager.php:363
+msgid "فایل"
+msgstr "فایل"
+
+#: includes/Admin/AdminManager.php:364
+msgid "اندازه پایه (Default)"
+msgstr "اندازه پایه (Default)"
+
+#: includes/Admin/AdminManager.php:365
+msgid "اندازه دسکتاپ"
+msgstr "اندازه دسکتاپ"
+
+#: includes/Admin/AdminManager.php:366
+msgid "اندازه تبلت"
+msgstr "اندازه تبلت"
+
+#: includes/Admin/AdminManager.php:367
+msgid "اندازه موبایل"
+msgstr "اندازه موبایل"
+
+#: includes/Admin/AdminManager.php:368
+msgid "فونت با موفقیت از کتابخانه حذف شد."
+msgstr "فونت با موفقیت از کتابخانه حذف شد."
+
+#: includes/Admin/AdminManager.php:369
+msgid "لطفاً حداقل یک فونت را برای افزودن انتخاب کنید."
+msgstr "لطفاً حداقل یک فونت را برای افزودن انتخاب کنید."
+
+#: includes/Admin/AdminManager.php:371
+msgid "مشاهده فایل"
+msgstr "مشاهده فایل"
+
+#: includes/Admin/AdminManager.php:372
+msgid "منبع:"
+msgstr "منبع:"
+
+#: includes/Admin/AdminManager.php:373
+msgid "خطا در ارتباط با سرور وردپرس."
+msgstr "خطا در ارتباط با سرور وردپرس."
+
+#: includes/API/RestController.php:242
+msgid "شما سطح دسترسی لازم برای مدیریت تنظیمات خطاط را ندارید."
+msgstr "شما سطح دسترسی لازم برای مدیریت تنظیمات خطاط را ندارید."
+
+#: includes/API/RestController.php:305
+msgid "ساختار تنظیمات ارسال‌شده نامعتبر است."
+msgstr "ساختار تنظیمات ارسال‌شده نامعتبر است."
+
+#: includes/API/RestController.php:322
+msgid "تنظیمات خطاط با موفقیت ذخیره و فایل CSS به‌روزرسانی شد."
+msgstr "تنظیمات خطاط با موفقیت ذخیره و فایل CSS به‌روزرسانی شد."
+
+#: includes/API/RestController.php:343
+msgid "تمام تنظیمات تایپوگرافی و رنگ به حالت پیش‌فرض بازنشانی شد."
+msgstr "تمام تنظیمات تایپوگرافی و رنگ به حالت پیش‌فرض بازنشانی شد."
+
+#: includes/API/RestController.php:382
+msgid "فایل پشتیبان معتبر نیست یا ساختار تنظیمات خطاط را ندارد."
+msgstr "فایل پشتیبان معتبر نیست یا ساختار تنظیمات خطاط را ندارد."
+
+#: includes/API/RestController.php:386
+msgid "این فایل متعلق به افزونه خطاط نیست."
+msgstr "این فایل متعلق به افزونه خطاط نیست."
+
+#: includes/API/RestController.php:421
+msgid "تنظیمات با موفقیت درون‌ریزی و اعمال شد."
+msgstr "تنظیمات با موفقیت درون‌ریزی و اعمال شد."
+
+#: includes/API/RestController.php:439
+msgid "اطلاعات پیش‌نمایش نامعتبر است."
+msgstr "اطلاعات پیش‌نمایش نامعتبر است."
+
+#: includes/API/RestController.php:507
+msgid "اطلاعات خانواده فونت به‌روزرسانی شد."
+msgstr "اطلاعات خانواده فونت به‌روزرسانی شد."
+
+#: includes/API/RestController.php:562
+msgid "وزن انتخاب‌شده حذف شد."
+msgstr "وزن انتخاب‌شده حذف شد."
+
+#: includes/API/RestController.php:579
+msgid "هیچ فایل فونتی انتخاب نشده است."
+msgstr "هیچ فایل فونتی انتخاب نشده است."
+
+#: includes/API/RestController.php:602
+#, php-format
+msgid "فونت «%s» با موفقیت اعتبارسنجی و به کتابخانه اضافه شد."
+msgstr "فونت «%s» با موفقیت اعتبارسنجی و به کتابخانه اضافه شد."
+
+#: includes/API/RestController.php:655
+#, php-format
+msgid "فونت گوگل «%s» با موفقیت به کتابخانه خطاط اضافه شد."
+msgstr "فونت گوگل «%s» با موفقیت به کتابخانه خطاط اضافه شد."
+
+#: includes/API/RestController.php:702
+msgid "هیچ فونتی برای افزودن به کتابخانه انتخاب نشده است."
+msgstr "هیچ فونتی برای افزودن به کتابخانه انتخاب نشده است."
+
+#: includes/API/RestController.php:716
+#, php-format
+msgid "%d فونت استخراج‌شده به کتابخانه خطاط اضافه شد."
+msgstr "%d فونت استخراج‌شده به کتابخانه خطاط اضافه شد."
+
+#: includes/API/RestController.php:737
+msgid "کش CSS پاک‌سازی و نسخه بهینه جدید تولید شد."
+msgstr "کش CSS پاک‌سازی و نسخه بهینه جدید تولید شد."
+
+#: includes/Colors/ColorManager.php:59
+msgid "رنگ متون و تیترها"
+msgstr "رنگ متون و تیترها"
+
+#: includes/Colors/ColorManager.php:61
+msgid "رنگ متن عمومی (Body)"
+msgstr "رنگ متن عمومی (Body)"
+
+#: includes/Colors/ColorManager.php:62
+msgid "رنگ پاراگراف‌ها (Paragraphs)"
+msgstr "رنگ پاراگراف‌ها (Paragraphs)"
+
+#: includes/Colors/ColorManager.php:63
+msgid "رنگ کلی همه تیترها (H1-H6)"
+msgstr "رنگ کلی همه تیترها (H1-H6)"
+
+#: includes/Colors/ColorManager.php:64
+msgid "رنگ اختصاصی H1"
+msgstr "رنگ اختصاصی H1"
+
+#: includes/Colors/ColorManager.php:65
+msgid "رنگ اختصاصی H2"
+msgstr "رنگ اختصاصی H2"
+
+#: includes/Colors/ColorManager.php:66
+msgid "رنگ اختصاصی H3"
+msgstr "رنگ اختصاصی H3"
+
+#: includes/Colors/ColorManager.php:67
+msgid "رنگ اختصاصی H4"
+msgstr "رنگ اختصاصی H4"
+
+#: includes/Colors/ColorManager.php:68
+msgid "رنگ اختصاصی H5"
+msgstr "رنگ اختصاصی H5"
+
+#: includes/Colors/ColorManager.php:69
+msgid "رنگ اختصاصی H6"
+msgstr "رنگ اختصاصی H6"
+
+#: includes/Colors/ColorManager.php:73
+msgid "رنگ لینک‌ها"
+msgstr "رنگ لینک‌ها"
+
+#: includes/Colors/ColorManager.php:75
+msgid "رنگ عادی لینک‌ها"
+msgstr "رنگ عادی لینک‌ها"
+
+#: includes/Colors/ColorManager.php:76
+msgid "رنگ Hover لینک‌ها"
+msgstr "رنگ Hover لینک‌ها"
+
+#: includes/Colors/ColorManager.php:80
+msgid "رنگ دکمه‌ها (Normal / Hover / Focus)"
+msgstr "رنگ دکمه‌ها (Normal / Hover / Focus)"
+
+#: includes/Colors/ColorManager.php:82
+msgid "رنگ متن دکمه‌ها"
+msgstr "رنگ متن دکمه‌ها"
+
+#: includes/Colors/ColorManager.php:83
+msgid "رنگ پس‌زمینه دکمه‌ها"
+msgstr "رنگ پس‌زمینه دکمه‌ها"
+
+#: includes/Colors/ColorManager.php:84
+msgid "رنگ کادر (Border) دکمه‌ها"
+msgstr "رنگ کادر (Border) دکمه‌ها"
+
+#: includes/Colors/ColorManager.php:85
+msgid "رنگ متن دکمه‌ها (Hover)"
+msgstr "رنگ متن دکمه‌ها (Hover)"
+
+#: includes/Colors/ColorManager.php:86
+msgid "رنگ پس‌زمینه دکمه‌ها (Hover)"
+msgstr "رنگ پس‌زمینه دکمه‌ها (Hover)"
+
+#: includes/Colors/ColorManager.php:87
+msgid "رنگ کادر دکمه‌ها (Hover)"
+msgstr "رنگ کادر دکمه‌ها (Hover)"
+
+#: includes/Colors/ColorManager.php:88
+msgid "رنگ متن دکمه‌ها (Focus)"
+msgstr "رنگ متن دکمه‌ها (Focus)"
+
+#: includes/Colors/ColorManager.php:89
+msgid "رنگ پس‌زمینه دکمه‌ها (Focus)"
+msgstr "رنگ پس‌زمینه دکمه‌ها (Focus)"
+
+#: includes/Colors/ColorManager.php:90
+msgid "رنگ کادر دکمه‌ها (Focus)"
+msgstr "رنگ کادر دکمه‌ها (Focus)"
+
+#: includes/Colors/ColorManager.php:94
+msgid "پس‌زمینه و کادر عمومی"
+msgstr "پس‌زمینه و کادر عمومی"
+
+#: includes/Colors/ColorManager.php:96
+msgid "رنگ پس‌زمینه صفحه (Body Background)"
+msgstr "رنگ پس‌زمینه صفحه (Body Background)"
+
+#: includes/Colors/ColorManager.php:97
+msgid "رنگ کادر عناصر و جداول (Border)"
+msgstr "رنگ کادر عناصر و جداول (Border)"
+
+#: includes/Extractor/FontExtractor.php:62
+#, php-format
+msgid "صفحه یا فایل هدف کد وضعیت HTTP %d برگرداند و قابل بررسی نیست."
+msgstr "صفحه یا فایل هدف کد وضعیت HTTP %d برگرداند و قابل بررسی نیست."
+
+#: includes/Extractor/FontExtractor.php:87
+msgid "در حالت CSS URL فقط فایل استایل بررسی می‌شود؛ به دلیل نبود DOM صفحه HTML، تمام فونت‌های @font-face در گروه Defined Fonts قرار می‌گیرند و ارجاعات سلکتورهای CSS به عنوان راهنما نمایش داده می‌شوند."
+msgstr "در حالت CSS URL فقط فایل استایل بررسی می‌شود؛ به دلیل نبود DOM صفحه HTML، تمام فونت‌های @font-face در گروه Defined Fonts قرار می‌گیرند و ارجاعات سلکتورهای CSS به عنوان راهنما نمایش داده می‌شوند."
+
+#: includes/Extractor/FontExtractor.php:158
+msgid "تحلیل صفحه بر پایه DOM ایستای HTML و تطبیق سلکتورهای CSS انجام شده است؛ عناصری که صرفاً پس از اجرای JavaScript پویا یا درون Shadow DOM ساخته شوند ممکن است در بخش Used Fonts شواهد ایستایی نداشته باشند."
+msgstr "تحلیل صفحه بر پایه DOM ایستای HTML و تطبیق سلکتورهای CSS انجام شده است؛ عناصری که صرفاً پس از اجرای JavaScript پویا یا درون Shadow DOM ساخته شوند ممکن است در بخش Used Fonts شواهد ایستایی نداشته باشند."
+
+#: includes/Extractor/FontExtractor.php:164
+#, php-format
+msgid "%d منبع استایل خارجی به دلیل محدودیت امنیتی، سقف تعداد درخواست یا عدم دسترسی سرور مقصد بررسی نشدند."
+msgstr "%d منبع استایل خارجی به دلیل محدودیت امنیتی، سقف تعداد درخواست یا عدم دسترسی سرور مقصد بررسی نشدند."
+
+#: includes/Extractor/FontExtractor.php:213
+msgid "بررسی نشده (سقف درخواست)"
+msgstr "بررسی نشده (سقف درخواست)"
+
+#: includes/Extractor/FontExtractor.php:291
+msgid "استفاده‌شده در DOM صفحه (تأییدشده)"
+msgstr "استفاده‌شده در DOM صفحه (تأییدشده)"
+
+#: includes/Extractor/FontExtractor.php:293
+msgid "تعریف‌شده در فایل CSS (بدون DOM برای تطبیق)"
+msgstr "تعریف‌شده در فایل CSS (بدون DOM برای تطبیق)"
+
+#: includes/Extractor/FontExtractor.php:294
+msgid "تعریف‌شده در CSS (عدم مشاهده شواهد استفاده در DOM ایستا)"
+msgstr "تعریف‌شده در CSS (عدم مشاهده شواهد استفاده در DOM ایستا)"
+
+#: includes/Extractor/FontExtractor.php:315
+msgid "در استایل عناصر صفحه استفاده شده اما تعریف @font-face مستقیمی در CSSهای قابل دسترس نداشت (فونت سیستمی یا منبع مسدود/پویا)."
+msgstr "در استایل عناصر صفحه استفاده شده اما تعریف @font-face مستقیمی در CSSهای قابل دسترس نداشت (فونت سیستمی یا منبع مسدود/پویا)."
+
+#: includes/Extractor/FontExtractor.php:354
+msgid "پوشه آپلود خطاط قابل دسترسی نیست."
+msgstr "پوشه آپلود خطاط قابل دسترسی نیست."
+
+#: includes/Extractor/FontExtractor.php:378
+msgid "اطلاعات نام خانواده یا آدرس فایل فونت ناقص است."
+msgstr "اطلاعات نام خانواده یا آدرس فایل فونت ناقص است."
+
+#: includes/Extractor/FontExtractor.php:401
+#, php-format
+msgid "%s: فرمت فایل برای استفاده در خطاط پشتیبانی نمی‌شود (فقط WOFF2، WOFF و TTF)."
+msgstr "%s: فرمت فایل برای استفاده در خطاط پشتیبانی نمی‌شود (فقط WOFF2، WOFF و TTF)."
+
+#: includes/Extractor/FontExtractor.php:485
+msgid "خطا در نوشتن فایل روی سرور."
+msgstr "خطا در نوشتن فایل روی سرور."
+
+#: includes/Extractor/FontExtractor.php:568
+msgid "سقف تعداد فایل‌های CSS مجاز"
+msgstr "سقف تعداد فایل‌های CSS مجاز"
+
+#: includes/Extractor/FontExtractor.php:962
+msgid "غیرقابل دسترس / مسدود"
+msgstr "غیرقابل دسترس / مسدود"
+
+#: includes/Extractor/FontExtractor.php:973
+#, php-format
+msgid "در دسترس (HTTP %d)"
+msgstr "در دسترس (HTTP %d)"
+
+#: includes/Extractor/FontExtractor.php:984
+#, php-format
+msgid "محدود یا خطا (HTTP %d)"
+msgstr "محدود یا خطا (HTTP %d)"
+
+#: includes/Fonts/FontLibrary.php:183
+#: includes/Fonts/FontLibrary.php:377
+msgid "نام خانواده فونت نمی‌تواند خالی باشد."
+msgstr "نام خانواده فونت نمی‌تواند خالی باشد."
+
+#: includes/Fonts/FontLibrary.php:255
+msgid "خطا در ثبت خانواده فونت در پایگاه داده."
+msgstr "خطا در ثبت خانواده فونت در پایگاه داده."
+
+#: includes/Fonts/FontLibrary.php:286
+msgid "آدرس فایل فونت نامعتبر است."
+msgstr "آدرس فایل فونت نامعتبر است."
+
+#: includes/Fonts/FontLibrary.php:350
+msgid "خطا در ذخیره وزن فونت در پایگاه داده."
+msgstr "خطا در ذخیره وزن فونت در پایگاه داده."
+
+#: includes/Fonts/FontLibrary.php:369
+msgid "فونت موردنظر یافت نشد."
+msgstr "فونت موردنظر یافت نشد."
+
+#: includes/Fonts/FontLibrary.php:457
+msgid "وزن موردنظر یافت نشد."
+msgstr "وزن موردنظر یافت نشد."
+
+#: includes/Fonts/FontLibrary.php:499
+msgid "فونت موردنظر در کتابخانه یافت نشد."
+msgstr "فونت موردنظر در کتابخانه یافت نشد."
+
+#: includes/Fonts/FontLibrary.php:512
+#, php-format
+msgid "فونت «%1$s» هم‌اکنون در %2$d بخش از تنظیمات خطاط استفاده شده است. آیا از حذف نهایی آن اطمینان دارید؟"
+msgstr "فونت «%1$s» هم‌اکنون در %2$d بخش از تنظیمات خطاط استفاده شده است. آیا از حذف نهایی آن اطمینان دارید؟"
+
+#: includes/Fonts/FontLibrary.php:603
+msgid "تایپوگرافی عمومی"
+msgstr "تایپوگرافی عمومی"
+
+#: includes/Fonts/FontLibrary.php:604
+msgid "ووکامرس (WooCommerce)"
+msgstr "ووکامرس (WooCommerce)"
+
+#: includes/Fonts/FontLibrary.php:605
+msgid "المنتور و گوتنبرگ"
+msgstr "المنتور و گوتنبرگ"
+
+#: includes/Fonts/FontLibrary.php:651
+msgid "سلکتورهای سفارشی CSS"
+msgstr "سلکتورهای سفارشی CSS"
+
+#: includes/Fonts/FontUploader.php:37
+msgid "لطفاً نام خانواده فونت را وارد کنید."
+msgstr "لطفاً نام خانواده فونت را وارد کنید."
+
+#: includes/Fonts/FontUploader.php:47
+msgid "ایجاد پوشه ذخیره فونت‌ها در وردپرس ممکن نیست."
+msgstr "ایجاد پوشه ذخیره فونت‌ها در وردپرس ممکن نیست."
+
+#: includes/Fonts/FontUploader.php:73
+msgid "ذخیره فایل فونت در پوشه آپلود با خطا مواجه شد."
+msgstr "ذخیره فایل فونت در پوشه آپلود با خطا مواجه شد."
+
+#: includes/Fonts/GoogleFonts.php:167
+msgid "نام فونت گوگل نامعتبر است."
+msgstr "نام فونت گوگل نامعتبر است."
+
+#: includes/Fonts/GoogleFonts.php:250
+msgid "دریافت اطلاعات فونت از Google Fonts با خطا مواجه شد. نام فونت یا اتصال اینترنت سرور را بررسی کنید."
+msgstr "دریافت اطلاعات فونت از Google Fonts با خطا مواجه شد. نام فونت یا اتصال اینترنت سرور را بررسی کنید."
+
+#: includes/Fonts/GoogleFonts.php:256
+msgid "پوشه ذخیره فونت‌ها قابل دسترسی نیست."
+msgstr "پوشه ذخیره فونت‌ها قابل دسترسی نیست."
+
+#: includes/Fonts/GoogleFonts.php:261
+msgid "هیچ فایل فونتی در پاسخ Google Fonts یافت نشد."
+msgstr "هیچ فایل فونتی در پاسخ Google Fonts یافت نشد."
+
+#: includes/Fonts/GoogleFonts.php:352
+msgid "دانلود فایل‌های فونت روی هاست با خطا مواجه شد."
+msgstr "دانلود فایل‌های فونت روی هاست با خطا مواجه شد."
+
+#: includes/Frontend/FrontendLoader.php:183
+msgid "پیش‌نمایش زنده خطاط (تغییرات هنوز نهایی نشده‌اند)"
+msgstr "پیش‌نمایش زنده خطاط (تغییرات هنوز نهایی نشده‌اند)"
+
+#: includes/Security/FontValidator.php:54
+msgid "محتوای فایل فونت قابل خواندن نیست."
+msgstr "محتوای فایل فونت قابل خواندن نیست."
+
+#: includes/Security/FontValidator.php:59
+msgid "فایل فونت ناقص یا نامعتبر است."
+msgstr "فایل فونت ناقص یا نامعتبر است."
+
+#: includes/Security/FontValidator.php:63
+msgid "حجم فایل فونت بیش از حد مجاز (۱۵ مگابایت) است."
+msgstr "حجم فایل فونت بیش از حد مجاز (۱۵ مگابایت) است."
+
+#: includes/Security/FontValidator.php:81
+msgid "امضای باینری فایل معتبر نیست. فقط فرمت‌های استاندارد WOFF2، WOFF و TTF مجاز هستند."
+msgstr "امضای باینری فایل معتبر نیست. فقط فرمت‌های استاندارد WOFF2، WOFF و TTF مجاز هستند."
+
+#: includes/Security/FontValidator.php:89
+msgid "پسوند فایل پشتیبانی نمی‌شود. فقط WOFF2، WOFF و TTF مجازند."
+msgstr "پسوند فایل پشتیبانی نمی‌شود. فقط WOFF2، WOFF و TTF مجازند."
+
+#: includes/Security/FontValidator.php:96
+#, php-format
+msgid "پسوند فایل (%1$s) با محتوای واقعی باینری فونت (%2$s) مطابقت ندارد."
+msgstr "پسوند فایل (%1$s) با محتوای واقعی باینری فونت (%2$s) مطابقت ندارد."
+
+#: includes/Security/FontValidator.php:107
+msgid "فایل بارگذاری‌شده حاوی کدهای غیرمجاز است و مسدود شد."
+msgstr "فایل بارگذاری‌شده حاوی کدهای غیرمجاز است و مسدود شد."
+
+#: includes/Security/FontValidator.php:131
+msgid "خطا در بارگذاری فایل فونت."
+msgstr "خطا در بارگذاری فایل فونت."
+
+#: includes/Security/FontValidator.php:135
+msgid "فایل موقت بارگذاری‌شده یافت نشد."
+msgstr "فایل موقت بارگذاری‌شده یافت نشد."
+
+#: includes/Security/FontValidator.php:143
+msgid "فرمت فایل مجاز نیست. لطفاً فایل WOFF2، WOFF یا TTF انتخاب کنید."
+msgstr "فرمت فایل مجاز نیست. لطفاً فایل WOFF2، WOFF یا TTF انتخاب کنید."
+
+#: includes/Security/FontValidator.php:147
+msgid "حجم فایل بیش از سقف ۱۵ مگابایت است."
+msgstr "حجم فایل بیش از سقف ۱۵ مگابایت است."
+
+#: includes/Security/FontValidator.php:158
+msgid "نوع MIME فایل معتبر نیست."
+msgstr "نوع MIME فایل معتبر نیست."
+
+#: includes/Security/FontValidator.php:165
+msgid "خواندن فایل بارگذاری‌شده با خطا مواجه شد."
+msgstr "خواندن فایل بارگذاری‌شده با خطا مواجه شد."
+
+#: includes/Security/UrlGuard.php:32
+msgid "آدرس واردشده نامعتبر یا بیش از حد طولانی است."
+msgstr "آدرس واردشده نامعتبر یا بیش از حد طولانی است."
+
+#: includes/Security/UrlGuard.php:37
+msgid "آدرس حاوی کاراکترهای غیرمجاز است."
+msgstr "آدرس حاوی کاراکترهای غیرمجاز است."
+
+#: includes/Security/UrlGuard.php:42
+msgid "ساختار آدرس URL معتبر نیست."
+msgstr "ساختار آدرس URL معتبر نیست."
+
+#: includes/Security/UrlGuard.php:47
+msgid "فقط پروتکل‌های HTTP و HTTPS مجاز هستند."
+msgstr "فقط پروتکل‌های HTTP و HTTPS مجاز هستند."
+
+#: includes/Security/UrlGuard.php:51
+msgid "استفاده از اطلاعات احراز هویت در آدرس مجاز نیست."
+msgstr "استفاده از اطلاعات احراز هویت در آدرس مجاز نیست."
+
+#: includes/Security/UrlGuard.php:56
+msgid "فقط پورت‌های استاندارد وب (80 و 443) مجاز هستند."
+msgstr "فقط پورت‌های استاندارد وب (80 و 443) مجاز هستند."
+
+#: includes/Security/UrlGuard.php:61
+msgid "دسترسی به هاست‌های محلی و داخلی مسدود است."
+msgstr "دسترسی به هاست‌های محلی و داخلی مسدود است."
+
+#: includes/Security/UrlGuard.php:67
+msgid "دسترسی به آدرس‌های IP خصوصی یا رزروشده مجاز نیست."
+msgstr "دسترسی به آدرس‌های IP خصوصی یا رزروشده مجاز نیست."
+
+#: includes/Security/UrlGuard.php:81
+msgid "امکان شناسایی DNS دامنه موردنظر وجود ندارد."
+msgstr "امکان شناسایی DNS دامنه موردنظر وجود ندارد."
+
+#: includes/Security/UrlGuard.php:86
+msgid "دامنه موردنظر به یک IP داخلی یا غیرمجاز اشاره می‌کند (محافظت SSRF)."
+msgstr "دامنه موردنظر به یک IP داخلی یا غیرمجاز اشاره می‌کند (محافظت SSRF)."
+
+#: includes/Security/UrlGuard.php:157
+#, php-format
+msgid "خطا در برقراری ارتباط با منبع خارجی: %s"
+msgstr "خطا در برقراری ارتباط با منبع خارجی: %s"
+
+#: includes/Security/UrlGuard.php:174
+msgid "تغییر مسیر (Redirect) بدون مقصد معتبر دریافت شد."
+msgstr "تغییر مسیر (Redirect) بدون مقصد معتبر دریافت شد."
+
+#: includes/Security/UrlGuard.php:177
+msgid "تعداد تغییر مسیرهای آدرس بیش از حد مجاز است."
+msgstr "تعداد تغییر مسیرهای آدرس بیش از حد مجاز است."
+
+#: includes/Security/UrlGuard.php:185
+msgid "حجم پاسخ دریافتی از سقف مجاز امنیتی بیشتر است."
+msgstr "حجم پاسخ دریافتی از سقف مجاز امنیتی بیشتر است."
+
+#: includes/Security/UrlGuard.php:199
+msgid "خطا در پردازش تغییر مسیر آدرس."
+msgstr "خطا در پردازش تغییر مسیر آدرس."
+
+#: includes/Typography/ElementsRegistry.php:25
+msgid "عناصر عمومی سایت"
+msgstr "عناصر عمومی سایت"
+
+#: includes/Typography/ElementsRegistry.php:28
+msgid "بدنه اصلی (Body)"
+msgstr "بدنه اصلی (Body)"
+
+#: includes/Typography/ElementsRegistry.php:33
+msgid "پاراگراف‌ها (Paragraph)"
+msgstr "پاراگراف‌ها (Paragraph)"
+
+#: includes/Typography/ElementsRegistry.php:38
+msgid "تیتر اول (H1)"
+msgstr "تیتر اول (H1)"
+
+#: includes/Typography/ElementsRegistry.php:43
+msgid "تیتر دوم (H2)"
+msgstr "تیتر دوم (H2)"
+
+#: includes/Typography/ElementsRegistry.php:48
+msgid "تیتر سوم (H3)"
+msgstr "تیتر سوم (H3)"
+
+#: includes/Typography/ElementsRegistry.php:53
+msgid "تیتر چهارم (H4)"
+msgstr "تیتر چهارم (H4)"
+
+#: includes/Typography/ElementsRegistry.php:58
+msgid "تیتر پنجم (H5)"
+msgstr "تیتر پنجم (H5)"
+
+#: includes/Typography/ElementsRegistry.php:63
+msgid "تیتر ششم (H6)"
+msgstr "تیتر ششم (H6)"
+
+#: includes/Typography/ElementsRegistry.php:68
+msgid "لینک‌ها (Links)"
+msgstr "لینک‌ها (Links)"
+
+#: includes/Typography/ElementsRegistry.php:73
+msgid "دکمه‌ها (Buttons)"
+msgstr "دکمه‌ها (Buttons)"
+
+#: includes/Typography/ElementsRegistry.php:85
+msgid "فیلدهای ورودی (Inputs)"
+msgstr "فیلدهای ورودی (Inputs)"
+
+#: includes/Typography/ElementsRegistry.php:99
+msgid "کادرهای متنی چندخطی (Textareas)"
+msgstr "کادرهای متنی چندخطی (Textareas)"
+
+#: includes/Typography/ElementsRegistry.php:104
+msgid "برچسب فرم‌ها (Labels)"
+msgstr "برچسب فرم‌ها (Labels)"
+
+#: includes/Typography/ElementsRegistry.php:109
+msgid "فهرست‌ها (Lists)"
+msgstr "فهرست‌ها (Lists)"
+
+#: includes/Typography/ElementsRegistry.php:114
+msgid "نقل‌قول‌ها (Blockquotes)"
+msgstr "نقل‌قول‌ها (Blockquotes)"
+
+#: includes/Typography/ElementsRegistry.php:119
+msgid "جداول (Tables)"
+msgstr "جداول (Tables)"
+
+#: includes/Typography/ElementsRegistry.php:126
+msgid "عناصر فروشگاه ووکامرس (WooCommerce)"
+msgstr "عناصر فروشگاه ووکامرس (WooCommerce)"
+
+#: includes/Typography/ElementsRegistry.php:129
+msgid "عنوان محصول (Product Title)"
+msgstr "عنوان محصول (Product Title)"
+
+#: includes/Typography/ElementsRegistry.php:139
+msgid "قیمت محصول (Product Price)"
+msgstr "قیمت محصول (Product Price)"
+
+#: includes/Typography/ElementsRegistry.php:149
+msgid "قیمت حراج / تخفیف (Sale Price)"
+msgstr "قیمت حراج / تخفیف (Sale Price)"
+
+#: includes/Typography/ElementsRegistry.php:159
+msgid "توضیحات محصول (Product Description)"
+msgstr "توضیحات محصول (Product Description)"
+
+#: includes/Typography/ElementsRegistry.php:169
+msgid "دسته‌بندی‌های محصول (Product Categories)"
+msgstr "دسته‌بندی‌های محصول (Product Categories)"
+
+#: includes/Typography/ElementsRegistry.php:178
+msgid "دکمه‌های خرید ووکامرس (Product Buttons)"
+msgstr "دکمه‌های خرید ووکامرس (Product Buttons)"
+
+#: includes/Typography/ElementsRegistry.php:189
+msgid "متای محصول (SKU, Tags, Meta)"
+msgstr "متای محصول (SKU, Tags, Meta)"
+
+#: includes/Typography/ElementsRegistry.php:197
+msgid "سبد خرید (Cart)"
+msgstr "سبد خرید (Cart)"
+
+#: includes/Typography/ElementsRegistry.php:206
+msgid "تسویه‌حساب (Checkout)"
+msgstr "تسویه‌حساب (Checkout)"
+
+#: includes/Typography/ElementsRegistry.php:217
+msgid "المنتور، گوتنبرگ و ابزارک‌ها (Elementor, Gutenberg & Widgets)"
+msgstr "المنتور، گوتنبرگ و ابزارک‌ها (Elementor, Gutenberg & Widgets)"
+
+#: includes/Typography/ElementsRegistry.php:220
+msgid "گوتنبرگ: عنوان نوشته / برگه"
+msgstr "گوتنبرگ: عنوان نوشته / برگه"
+
+#: includes/Typography/ElementsRegistry.php:225
+msgid "گوتنبرگ: بلوک تیتر (Heading Block)"
+msgstr "گوتنبرگ: بلوک تیتر (Heading Block)"
+
+#: includes/Typography/ElementsRegistry.php:230
+msgid "گوتنبرگ: بلوک پاراگراف و محتوا"
+msgstr "گوتنبرگ: بلوک پاراگراف و محتوا"
+
+#: includes/Typography/ElementsRegistry.php:235
+msgid "گوتنبرگ: بلوک دکمه (Button Block)"
+msgstr "گوتنبرگ: بلوک دکمه (Button Block)"
+
+#: includes/Typography/ElementsRegistry.php:240
+msgid "گوتنبرگ: بلوک نقل‌قول (Quote / Pullquote)"
+msgstr "گوتنبرگ: بلوک نقل‌قول (Quote / Pullquote)"
+
+#: includes/Typography/ElementsRegistry.php:245
+msgid "گوتنبرگ: بلوک فهرست ناوبری (Navigation)"
+msgstr "گوتنبرگ: بلوک فهرست ناوبری (Navigation)"
+
+#: includes/Typography/ElementsRegistry.php:250
+msgid "ابزارک‌های وردپرس (Widgets & Sidebar)"
+msgstr "ابزارک‌های وردپرس (Widgets & Sidebar)"
+
+#: includes/Typography/ElementsRegistry.php:255
+msgid "عنوان ابزارک‌ها (Widget Titles)"
+msgstr "عنوان ابزارک‌ها (Widget Titles)"
+
+#: includes/Typography/ElementsRegistry.php:260
+msgid "المنتور: ویجت عنوان (Heading Widget)"
+msgstr "المنتور: ویجت عنوان (Heading Widget)"
+
+#: includes/Typography/ElementsRegistry.php:265
+msgid "المنتور: ویجت ویرایشگر متن (Text Editor)"
+msgstr "المنتور: ویجت ویرایشگر متن (Text Editor)"
+
+#: includes/Typography/ElementsRegistry.php:270
+msgid "المنتور: ویجت دکمه (Button Widget)"
+msgstr "المنتور: ویجت دکمه (Button Widget)"
+
+#: includes/Typography/ElementsRegistry.php:275
+msgid "المنتور: ویجت منوی ناوبری (Nav Menu)"
+msgstr "المنتور: ویجت منوی ناوبری (Nav Menu)"
+
+#: includes/Typography/ElementsRegistry.php:280
+msgid "المنتور: عنوان Icon Box و Image Box"
+msgstr "المنتور: عنوان Icon Box و Image Box"
+
+#: includes/Typography/ElementsRegistry.php:285
+msgid "المنتور: عنوان آکاردئون و تب‌ها"
+msgstr "المنتور: عنوان آکاردئون و تب‌ها"
+
+#: templates/admin-app.php:27
+msgid "۱۰۰٪ رایگان"
+msgstr "۱۰۰٪ رایگان"
+
+#: templates/admin-app.php:30
+msgid "مدیریت جامع فونت، تایپوگرافی و رنگ‌بندی وردپرس — محصولی از"
+msgstr "مدیریت جامع فونت، تایپوگرافی و رنگ‌بندی وردپرس — محصولی از"
+
+#: templates/admin-app.php:38
+msgid "تغییرات ذخیره‌نشده"
+msgstr "تغییرات ذخیره‌نشده"
+
+#: templates/admin-app.php:52
+msgid "بخش‌های خطاط"
+msgstr "بخش‌های خطاط"
+
+#: templates/admin-app.php:56
+msgid "در حال بارگذاری پنل خطاط..."
+msgstr "در حال بارگذاری پنل خطاط..."
